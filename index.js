@@ -31,7 +31,7 @@ app.use(createProxyMiddleware(
 ))
 app.use(createProxyMiddleware(
     {
-        pathFilter:(path)=> path.startsWith("/vendor") || path.startsWith("/outlet") || path.startsWith("/menu-category") || path.startsWith("/menu-item"),
+        pathFilter:(path)=> path.startsWith("/vendor") || path.startsWith("/outlet") || path.startsWith("/menu-category") || path.startsWith("/menu-item") || path.startsWith("/inventory"),
         target:process.env.VENDOR_SERVICE_URL,
         changeOrigin:true
     }
